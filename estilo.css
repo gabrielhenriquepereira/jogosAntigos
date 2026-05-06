@@ -30,6 +30,24 @@ background-image: url(imagens/istockphoto-1732963074-612x612.jpg);
 #DK1{
      background-image: url(imagens/Floresta.jpg);
 }
+#dk{
+    color: white;
+}
+#dk2{
+    color: white;
+}
+#mario0{
+    background: url(imagens/mariofundo.webp);
+}
+#mario{
+    color: white;
+}
+#mario1{
+         color: white;
+}
+body{
+    background-color: rgba(207, 218, 193, 0.63);
+}
 
 
 
